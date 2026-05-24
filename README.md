@@ -1,71 +1,181 @@
-# 👨💻 Ahmed Reda Elgharbawy  
-**Flutter Architect 🚀 | Mobile App Alchemist ⚡ | 7+ Apps Published 📱**  
-📍 Cairo, Egypt | 📧 devahmedelgharbawy@gmail.com | 📱 +201116644523  
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/-View_My_Spells-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedRedagh)
-[![LinkedIn](https://img.shields.io/badge/-Decode_My_Matrix-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devreda/)
+# Ahmed Reda Elgharbawy
+### Senior Flutter Developer · Mobile Application Engineer
 
----
+*Cairo, Egypt · Building mobile apps that people actually use*
 
-## 🔥 **Code Wizardry in Action**  
-**3+ Years** crafting pixel-perfect Flutter experiences • **7+ Production Apps** • **AI/ML Integration Specialist**  
+[![Email](https://img.shields.io/badge/Email-devahmedelgharbawy%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:devahmedelgharbawy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-devreda-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://linkedin.com/in/devreda)
+[![GitHub](https://img.shields.io/badge/GitHub-devahmedelgharbawy-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/devahmedelgharbawy)
+[![Phone](https://img.shields.io/badge/Phone-%2B20_111_664_4523-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366&labelColor=161b22)](tel:+201116644523)
 
-✅ **Proven Impact**:  
-- Built health/fitness apps with **1M+ sensor data points** integration (Google Fit/Apple Health)  
-- Engineered real-time sports prediction platforms with **95% API reliability**  
-- Reduced app load times by **40%** through advanced state management  
-- Mentored 15+ developers in BLoC architecture best practices  
+</div>
 
 ---
 
-## 🛠️ **Technical Arsenal**  
+## `$ whoami`
 
-### 📱 **Flutter Mastery**  
-`Flutter 3` • `Dart 3` • `BLoC/Riverpod` • `Platform Channels` • `Custom Widgets`  
-`Firebase Suite` • `GraphQL/REST` • `Isar/Hive` • `CI/CD Pipelines`  
-
-### 🎯 **Key Achievements**  
-- **94%** Crash-free user experiences in production apps  
-- **4.8+** Average app rating across 7 published applications  
-- **2x** Faster feature delivery using Clean Architecture  
-
-### 🏆 **Certifications**  
-- **Clean Architecture & Testing Masterclass** (Udemy)  
-- **Flutter BLoC Pattern Expert** (Udemy)  
-- **Google Developer Challenge Scholar**  
+Flutter developer with **4+ years** building mobile apps across healthcare, fintech, and enterprise. I take products from zero to the App Store — owning architecture, delivery, and the hard decisions in between. I've led mobile development end-to-end and worked on the product side, depending on what the team needed. I work best in environments that move fast and care about code quality.
 
 ---
 
-## 🚀 **Featured Creations**  
+## `$ stats --production`
 
-| Project | Highlights | Tech Stack |  
-|---------|------------|------------|  
-| **[League+](https://play.google.com/)** | Real-time sports prediction platform with custom league creation | `Flutter` `GraphQL` `Firebase` `BLoC` |  
-| **[Sanad Health](https://play.google.com/)** | Health challenge app with Google Fit/Apple Health integration | `Flutter` `Firestore` `Sensor API` `Lottie` |  
-| **[I-News TV](https://play.google.com/)** | Media-rich news platform with video/podcast integration | `Flutter` `Video Player` `WebView` `Pagination` |  
+<div align="center">
+
+| 4+ Years | 10+ Apps | 4.4★ Avg Rating | 130K+ Downloads |
+|:---:|:---:|:---:|:---:|
+| Experience | Published | Store Rating | Users Reached |
+
+</div>
 
 ---
-## 🏆 Trophy Wall
-| Metric | Achievement | Proof |
-|--------|-------------|-------|
-| App Performance | 40% Faster Load Times | League+ Analytics |
-| Code Quality | 99.7% Crash-Free Sessions | Sanad Health Reports |
-| User Love | 4.8★ Average Rating | 7 Published Apps |
 
-## 🚨 Recent Code Exploits
+## `$ cat architecture.dart`
 
-### 🔥 League+ Revolution  
-*Sports prediction platform shaking stadiums*  
-```bash
-# Tech DNA
-Flutter 3.13 • BLoC 8.1 • GraphQL 5.0 • Firebase Extensions
-## 🏗️ **Architecture Blueprints**  
 ```dart
-void buildSuccess() {
-  return CleanArchitecture(
-    stateManagement: BLoC,
-    testing: [UnitTests(), WidgetTests(), IntegrationTests()],
-    patterns: [RepositoryPattern, DependencyInjection],
-    performance: [IsolateProcessing, R8 Optimization],
+// How I build every production app
+class ElgharbawyApproach {
+  final Architecture pattern  = CleanArchitecture();
+  final StateManager preferred = BLoC();
+  final Performance  target   = Performance(
+    fps: 60, coldStart: 'optimised', crashes: 0,
+  );
+
+  void ship() => Result(
+    quality : 'pixel-perfect',
+    tests   : [Unit(), Widget(), Integration()],
+    rating  : 4.4, // avg across 10 apps
   );
 }
+```
+
+---
+
+## `$ flutter pub get` — Technical Arsenal
+
+**Mobile Core**
+`Flutter` `Dart` `Jetpack Compose` `Kotlin` `Java` `Cross-Platform`
+
+**State & Architecture**
+`BLoC / Cubit` `Riverpod` `Provider` `GetX` `Clean Architecture` `MVVM` `Repository Pattern` `SOLID`
+
+**Backend & APIs**
+`Firebase` `Firestore` `REST APIs` `GraphQL` `WebSockets` `Hive` `SQLite`
+
+**Platform Integrations**
+`Apple Health` `Google Fit` `Google Maps SDK` `Agora` `Payment Gateways`
+
+**DevOps & Tooling**
+`Git` `CI/CD` `Fastlane` `FCM` `Deep Links` `GoRouter` `Lottie`
+
+**Testing & Quality**
+`Unit Testing` `Widget Testing` `Integration Testing` `Code Reviews` `Clean Code`
+
+---
+
+## `$ git log --experience`
+
+### 🏢 Senior Flutter Developer — Girix Solutions
+**Apr 2024 – Present · Cairo · Full-time**
+
+- Led end-to-end mobile development for 3+ enterprise clients — full lifecycle from requirements to production
+- Clean Architecture + MVVM → **40% reduction** in codebase complexity
+- Achieved consistent **60 fps** UI rendering and **35% faster** cold-start times
+- Mentored 2 junior developers; authored team coding standards and best-practice docs
+- Published **4 applications** on Google Play & App Store · **4.3+ avg rating**
+
+---
+
+### 🏃 Software Engineer, Mobile — Sanad
+**Oct 2023 – Present · Cairo · Part-time**
+
+- Apple Health & Google Fit API integration — eliminated **90% of manual data entry**
+- Built full multimedia platform (articles, podcasts, videos, community feed) with offline-first support
+- Custom Lottie-animated calendar system and location-based challenge tracking
+- **4.5★ rating** on both iOS and Android through consistent performance optimisation
+
+---
+
+### ⚽ Flutter Engineer — League Plus
+**May 2024 – Mar 2025 · Cairo · Contract**
+
+- GraphQL real-time match data with **99.9% uptime** and sub-second latency
+- Deep linking + referral engine → **+25% user acquisition** uplift
+- FCM push notifications at **40% open rate** · grew community to **30K+ active users**
+
+---
+
+### 💻 Flutter Developer — Freelance
+**Aug 2021 – Nov 2023 · Remote**
+
+- Delivered **6+ production apps** across healthcare, media, and transportation independently
+- Integrated payments, real-time chat (Agora), Google Maps, and thermal printing
+- Reusable component libraries cutting dev time by **30%** · **95% client satisfaction rate**
+
+---
+
+## `$ adb install --production` — Live Applications
+
+| App | Category | Highlight | Stack |
+|-----|----------|-----------|-------|
+| **[Sanad Rewards](https://play.google.com/)** 🏅 | Health & Wellness | 100K+ downloads · 50K+ active users · 4.5★ | Flutter · BLoC · Firebase · Apple Health |
+| **[League Plus](https://play.google.com/)** ⚽ | Sports Prediction | 30K+ users · 99.9% uptime · +25% acquisition | Flutter · BLoC · GraphQL · Hive · FCM |
+| **[Salute](https://play.google.com/)** 🚑 | Medical Transport | −30% patient no-shows · real-time tracking | Flutter · Cubit · Maps SDK · Socket.IO |
+| **[The Kitchen](https://play.google.com/)** 🍽️ | Restaurant POS | Full offline-first POS & inventory management | Flutter · BLoC · REST · Local Storage |
+| **[I-News TV](https://play.google.com/)** 📺 | Live Streaming | HLS/RTMP adaptive bitrate · custom player | Flutter · BLoC · Video Streaming · Firebase |
+| **[A Year in Review](https://play.google.com/)** 🏥 | Medical Conference | QR attendance · RTL/LTR localisation | Flutter · Cubit · REST · Firebase |
+| **[Pulse](https://play.google.com/)** 💪 | Gym & Fitness | Real-time chat · pedometer · deep linking | Flutter · BLoC · GraphQL · Firebase |
+| **[GTS CRM](https://apps.apple.com/)** 📊 | CRM | Client pipeline · offline sync for field teams | Flutter · BLoC · REST · GoRouter |
+| **[Islami Hub](https://apps.apple.com/)** 🕌 | Islamic Companion | Qibla compass · 85%+ FCM delivery rate | Flutter · Cubit · Location · Firebase |
+| **Spider ERP** 🏭 | Enterprise Billing | Thermal printing · barcode scanning · ERP | Flutter · BLoC · REST · Localization |
+
+---
+
+## `$ measure --impact`
+
+<div align="center">
+
+| Metric | Result | Context |
+|:-------|:------:|:--------|
+| Codebase complexity | **↓ 40%** | Clean Architecture + MVVM at Girix |
+| Cold-start time | **↓ 35%** | Performance optimisation across apps |
+| UI rendering | **60 fps** | Consistent across all shipped products |
+| Manual data entry | **↓ 90%** | Health API real-time sync at Sanad |
+| Dev time | **↓ 30%** | Reusable component libraries |
+| Client satisfaction | **95%** | On-time delivery, responsive comms |
+
+</div>
+
+---
+
+## `$ cat education.txt`
+
+**B.Sc. Computer Science** — Mansoura University (FCIS), 2016–2020
+
+**Certifications**
+- Flutter Advanced — Clean Architecture & MVVM · Udemy (Mar 2025)
+- Certified Software Engineer · HackerRank (Mar 2025)
+- Clean Architecture & Testing Masterclass · Udemy (Dec 2020)
+- Flutter BLoC Pattern · Udemy (Feb 2020)
+- Google Developer Challenge Scholarship: Mobile Web (May 2018)
+- Microsoft Student Partnership (MSP) Internship (Feb 2017)
+
+---
+
+## `$ locale --info`
+
+🌍 **Languages:** Arabic (Native) · English (Professional Working)
+✅ **Military Service:** Completed
+📍 **Location:** Cairo, Egypt · Open to remote
+
+---
+
+<div align="center">
+
+*"I take products from zero to the App Store, owning architecture, delivery, and the hard decisions in between."*
+
+[![Profile Views](https://komarev.com/ghpvc/?username=devahmedelgharbawy&color=00d4aa&style=flat-square&label=profile+views)](https://github.com/devahmedelgharbawy)
+
+</div>
