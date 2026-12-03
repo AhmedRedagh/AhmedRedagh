@@ -8,6 +8,8 @@ Health-platform integrations (Apple Health, Google Fit) · offline-first apps ·
 
 📍 Cairo, Egypt · **Open to:** Remote · Relocation (KSA / UAE)
 
+✉️ devahmedelgharbawy@gmail.com
+
 [![Email](https://img.shields.io/badge/Email-devahmedelgharbawy%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:devahmedelgharbawy@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devreda-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://linkedin.com/in/devreda)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmedredagh.github.io-0d1117?style=flat-square&logo=googlechrome&logoColor=00d4aa&labelColor=161b22)](https://ahmedredagh.github.io/portfolio)
@@ -31,8 +33,8 @@ I've spent 5+ years building Flutter apps for production, and more than 10 are l
 | **The Kitchen**<br>[iOS](https://apps.apple.com/us/app/the-kitchen/id6759858829) · [Android](https://play.google.com/store/apps/details?id=com.thekitchen.pos) | Restaurant POS | Offline-first POS with a sync queue and conflict resolution, thermal receipt and kitchen-ticket printing |
 | **Rawafed**<br>[iOS](https://apps.apple.com/us/app/rawafed-%D8%B1%D9%88%D8%A7%D9%81%D8%AF/id6758261806) · [Android](https://play.google.com/store/apps/details?id=com.websoft.rawafed_app) | Real estate services | Lead developer from scratch: listings with Google Maps search, bookable services, in-app payments, RTL |
 | **League+**<br>[Android](https://play.google.com/store/apps/details?id=com.leaguepred.app) | Sports predictions, 10K+ downloads | Live match data over GraphQL subscriptions, private leagues, deep-link referrals |
-| **Islami Hub**<br>[iOS](https://apps.apple.com/eg/app/islami-hub/id6756878998) | Quran, prayer times, azkar | Patched the alarm plugin's native Android code, offline Daily Hadith in 5 languages |
-| **CRM GTS**<br>[iOS](https://apps.apple.com/us/app/crm-gts/id6755529911) | Client self-service portal | Licences and activations, QR invoices, support tickets, OTP reset, Arabic/English |
+| **Islami Hub**<br>[iOS](https://apps.apple.com/eg/app/islami-hub/id6756878998) | Quran, prayer times, azkar (team of 3) | Patched the alarm plugin's native Android code, offline Daily Hadith in 5 languages |
+| **CRM GTS**<br>[iOS](https://apps.apple.com/us/app/crm-gts/id6755529911) | Client self-service portal | Licensed programs and activations, QR invoices, support tickets, OTP reset, Arabic/English |
 
 Also shipped: **A Year in Review** ([iOS](https://apps.apple.com/app/year-in-review/id6747784581) · [Android](https://play.google.com/store/apps/details?id=com.yearinreview.app)), medical conferences with QR attendance · **I-News TV** ([iOS](https://apps.apple.com/us/app/id1532198502) · [Android](https://play.google.com/store/apps/details?id=com.abualgaitinews.app)), live news streaming over HLS/RTMP.
 
@@ -41,7 +43,7 @@ Also shipped: **A Year in Review** ([iOS](https://apps.apple.com/app/year-in-rev
 - **Health integrations:** Apple Health and Google Fit with background sync, so steps reach challenges without opening the app
 - **Offline-first:** local database as the source the UI reads, sync queues that send on reconnect and resolve conflicts
 - **Arabic/English RTL** products, end to end
-- **ZATCA Phase 2 e-invoicing:** invoices signed on the device, upload queue, signed returns and re-issue of rejected documents
+- **ZATCA Phase 2 e-invoicing** (Mini Sales and Mini Wash, in development): invoices signed on the device, upload queue, signed returns and re-issue of rejected documents
 - **Release ownership:** both stores, GitHub Actions, Fastlane, and Shorebird over-the-air patches
 
 ## Open source
@@ -67,9 +69,9 @@ Clean Architecture · MVVM · GoRouter · Dio · Hive · WebSockets/Pusher · Ag
 
 ## Experience
 
-- **Senior Flutter Developer, Girix Solutions** · Apr 2024 – Present · Lead mobile development across 6 apps shipped to both stores; mentor 2 junior developers
+- **Senior Flutter Developer, Girix Solutions** · Apr 2024 – Present (full-time) · Lead mobile development across 6 apps shipped to both stores; mentor 2 junior developers
 - **Mobile Software Engineer, Sanad** · Oct 2023 – Present (part-time) · Sanad Rewards, Sanad Business, Pulse
-- **Flutter Engineer, League Plus** · May 2024 – Mar 2025 (contract) · League+ sports predictions
+- **Flutter Engineer, League Plus** · May 2024 – Mar 2025 (contract, part-time alongside full-time role) · League+ sports predictions
 - **Flutter Developer, Freelance** · Aug 2021 – Nov 2023 · 4 production apps shipped solo
 
 **Education:** B.Sc. Computer Science, Mansoura University (FCIS), 2016–2020 · ITI Full Stack .NET, 2019
