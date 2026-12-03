@@ -5,9 +5,9 @@
 
 *Cairo, Egypt · Building mobile apps that people actually use*
 
-[![Email](https://img.shields.io/badge/Email-devahmedelgharbawy%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:devahmedelgharbawy@gmail.com)
+[![Email](https://img.shields.io/badge/Email-AhmedRedagh%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:AhmedRedagh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devreda-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://linkedin.com/in/devreda)
-[![GitHub](https://img.shields.io/badge/GitHub-devahmedelgharbawy-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/devahmedelgharbawy)
+[![GitHub](https://img.shields.io/badge/GitHub-AhmedRedagh-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/AhmedRedagh)
 [![Phone](https://img.shields.io/badge/Phone-%2B20_111_664_4523-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366&labelColor=161b22)](tel:+201116644523)
 
 </div>
@@ -192,6 +192,6 @@ class ElgharbawyApproach {
 
 [![GitHub followers](https://img.shields.io/github/followers/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22)](https://github.com/AhmedRedagh?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22&label=stars)](https://github.com/AhmedRedagh?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=devahmedelgharbawy&color=00d4aa&style=flat-square&label=profile+views)](https://github.com/devahmedelgharbawy)
+[![Profile Views](https://komarev.com/ghpvc/?username=AhmedRedagh&color=00d4aa&style=flat-square&label=profile+views)](https://github.com/AhmedRedagh)
 
 </div>
