@@ -1,197 +1,79 @@
 <div align="center">
 
 # Ahmed Reda Elgharbawy
-### Senior Flutter Developer · Mobile Application Engineer
 
-*Cairo, Egypt · Building mobile apps that people actually use*
+**Senior Flutter Developer** · 5+ years · 10+ apps live on Google Play and the App Store
+
+Health-platform integrations (Apple Health, Google Fit) · offline-first apps · Arabic/English RTL
+
+📍 Cairo, Egypt · **Open to:** Remote · Relocation (KSA / UAE)
 
 [![Email](https://img.shields.io/badge/Email-devahmedelgharbawy%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:devahmedelgharbawy@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devreda-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://linkedin.com/in/devreda)
-[![GitHub](https://img.shields.io/badge/GitHub-AhmedRedagh-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/AhmedRedagh)
-[![Phone](https://img.shields.io/badge/Phone-%2B20_111_664_4523-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366&labelColor=161b22)](tel:+201116644523)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ahmedredagh.github.io-0d1117?style=flat-square&logo=googlechrome&logoColor=00d4aa&labelColor=161b22)](https://ahmedredagh.github.io/portfolio)
+[![pub.dev](https://img.shields.io/badge/pub.dev-erp__calculator-0d1117?style=flat-square&logo=dart&logoColor=0175C2&labelColor=161b22)](https://pub.dev/packages/erp_calculator)
 
 </div>
 
 ---
 
-## `$ whoami`
+## About
 
-Flutter developer with **4+ years** building mobile apps across healthcare, fintech, and enterprise. I take products from zero to the App Store — owning architecture, delivery, and the hard decisions in between. I've led mobile development end-to-end and worked on the product side, depending on what the team needed. I work best in environments that move fast and care about code quality.
+I've spent 5+ years building Flutter apps for production, and more than 10 are live on the stores, in health, fintech, media and enterprise. I usually own the architecture and the release pipeline, from first commit to store listing, and I mentor junior developers through code review.
 
----
+## Featured apps
 
-## `$ stats --production`
+| App | What it is | What I built |
+|:----|:-----------|:-------------|
+| **Sanad Rewards**<br>[iOS](https://apps.apple.com/eg/app/sanad-rewards/id6448073834) · [Android](https://play.google.com/store/apps/details?id=com.ubd.sanad) | Health challenges and rewards | Apple Health / Google Fit sync with background updates, team challenges, offline-first content (articles, podcasts, video), Shorebird OTA patches |
+| **Sanad Business**<br>[iOS](https://apps.apple.com/us/app/sanad-business/id6805096924) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.business) | Workplace wellbeing | Rebuilt Sanad's corporate wellness mode as a standalone app and shipped it to both stores |
+| **Pulse**<br>[iOS](https://apps.apple.com/eg/app/pulse-trainer/id6767938059) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.sanad.pulse) | Gym training and fitness | Real-time chat over Pusher, pedometer step tracking, video workouts, FCM reminders |
+| **The Kitchen**<br>[iOS](https://apps.apple.com/us/app/the-kitchen/id6759858829) · [Android](https://play.google.com/store/apps/details?id=com.thekitchen.pos) | Restaurant POS | Offline-first POS with a sync queue and conflict resolution, thermal receipt and kitchen-ticket printing |
+| **Rawafed**<br>[iOS](https://apps.apple.com/us/app/rawafed-%D8%B1%D9%88%D8%A7%D9%81%D8%AF/id6758261806) · [Android](https://play.google.com/store/apps/details?id=com.websoft.rawafed_app) | Real estate services | Lead developer from scratch: listings with Google Maps search, bookable services, in-app payments, RTL |
+| **League+**<br>[Android](https://play.google.com/store/apps/details?id=com.leaguepred.app) | Sports predictions, 10K+ downloads | Live match data over GraphQL subscriptions, private leagues, deep-link referrals |
+| **Islami Hub**<br>[iOS](https://apps.apple.com/eg/app/islami-hub/id6756878998) | Quran, prayer times, azkar | Patched the alarm plugin's native Android code, offline Daily Hadith in 5 languages |
+| **CRM GTS**<br>[iOS](https://apps.apple.com/us/app/crm-gts/id6755529911) | Client self-service portal | Licences and activations, QR invoices, support tickets, OTP reset, Arabic/English |
 
-<div align="center">
+Also shipped: **A Year in Review** ([iOS](https://apps.apple.com/app/year-in-review/id6747784581) · [Android](https://play.google.com/store/apps/details?id=com.yearinreview.app)), medical conferences with QR attendance · **I-News TV** ([iOS](https://apps.apple.com/us/app/id1532198502) · [Android](https://play.google.com/store/apps/details?id=com.abualgaitinews.app)), live news streaming over HLS/RTMP.
 
-| 4+ Years | 10+ Apps | 4.4★ Avg Rating | 130K+ Downloads |
-|:---:|:---:|:---:|:---:|
-| Experience | Published | Store Rating | Users Reached |
+## What I'm strongest at
 
-</div>
+- **Health integrations:** Apple Health and Google Fit with background sync, so steps reach challenges without opening the app
+- **Offline-first:** local database as the source the UI reads, sync queues that send on reconnect and resolve conflicts
+- **Arabic/English RTL** products, end to end
+- **ZATCA Phase 2 e-invoicing:** invoices signed on the device, upload queue, signed returns and re-issue of rejected documents
+- **Release ownership:** both stores, GitHub Actions, Fastlane, and Shorebird over-the-air patches
 
----
+## Open source
 
-## `$ cat architecture.dart`
+**[erp_calculator](https://pub.dev/packages/erp_calculator)** [![pub package](https://img.shields.io/pub/v/erp_calculator?style=flat-square&logo=dart&color=0175C2&labelColor=161b22)](https://pub.dev/packages/erp_calculator)
 
-```dart
-// How I build every production app
-class ElgharbawyApproach {
-  final Architecture pattern  = CleanArchitecture();
-  final StateManager preferred = BLoC();
-  final Performance  target   = Performance(
-    fps: 60, coldStart: 'optimised', crashes: 0,
-  );
+A pure-Dart billing engine (verified publisher, 140/160 pub points): exclusive, inclusive and no-tax modes, item-level and bill-level discounts, and a step-by-step audit trail of every calculation. Runs on every Flutter platform, including web/WASM.
 
-  void ship() => Result(
-    quality : 'pixel-perfect',
-    tests   : [Unit(), Widget(), Integration()],
-    rating  : 4.4, // avg across 10 apps
-  );
-}
-```
+## Tech stack
 
----
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![BLoC](https://img.shields.io/badge/BLoC%20%2F%20Cubit-00ADD8?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black)
+![Shorebird](https://img.shields.io/badge/Shorebird-2B2B2B?style=flat-square&logo=flutter&logoColor=white)
 
-## `$ flutter pub get` — Technical Arsenal
+Clean Architecture · MVVM · GoRouter · Dio · Hive · WebSockets/Pusher · Agora · Google Maps SDK · deep links · Lottie · unit, widget and integration testing
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
-  <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" alt="Fastlane"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
+## Experience
 
-**Mobile Core**
-`Flutter` `Dart` `Jetpack Compose` `Kotlin` `Java` `Cross-Platform`
+- **Senior Flutter Developer, Girix Solutions** · Apr 2024 – Present · Lead mobile development across 6 apps shipped to both stores; mentor 2 junior developers
+- **Mobile Software Engineer, Sanad** · Oct 2023 – Present (part-time) · Sanad Rewards, Sanad Business, Pulse
+- **Flutter Engineer, League Plus** · May 2024 – Mar 2025 (contract) · League+ sports predictions
+- **Flutter Developer, Freelance** · Aug 2021 – Nov 2023 · 4 production apps shipped solo
 
-**State & Architecture**
-`BLoC / Cubit` `Riverpod` `Provider` `GetX` `Clean Architecture` `MVVM` `Repository Pattern` `SOLID`
+**Education:** B.Sc. Computer Science, Mansoura University (FCIS), 2016–2020 · ITI Full Stack .NET, 2019
 
-**Backend & APIs**
-`Firebase` `Firestore` `REST APIs` `GraphQL` `WebSockets` `Hive` `SQLite`
+**Certifications:** Flutter Advanced: Clean Architecture & MVVM, Udemy 2025 ([view](https://udemy-certificate.s3.amazonaws.com/image/UC-95f9acdd-7725-4d5b-b000-a679dc4ff499.jpg)) · Certified Software Engineer, HackerRank 2025 ([view](https://www.hackerrank.com/certificates/iframe/0f608c8586cd)) · Clean Architecture & Testing Masterclass, Udemy 2021 · Flutter BLoC Pattern, Udemy 2020
 
-**Platform Integrations**
-`Apple Health` `Google Fit` `Google Maps SDK` `Agora` `Payment Gateways`
-
-**DevOps & Tooling**
-`Git` `CI/CD` `Fastlane` `FCM` `Deep Links` `GoRouter` `Lottie`
-
-**Testing & Quality**
-`Unit Testing` `Widget Testing` `Integration Testing` `Code Reviews` `Clean Code`
-
----
-
-## `$ git log --experience`
-
-### 🏢 Senior Flutter Developer — Girix Solutions
-**Apr 2024 – Present · Cairo · Full-time**
-
-- Led end-to-end mobile development for 3+ enterprise clients — full lifecycle from requirements to production
-- Clean Architecture + MVVM → **40% reduction** in codebase complexity
-- Achieved consistent **60 fps** UI rendering and **35% faster** cold-start times
-- Mentored 2 junior developers; authored team coding standards and best-practice docs
-- Published **4 applications** on Google Play & App Store · **4.3+ avg rating**
-
----
-
-### 🏃 Software Engineer, Mobile — Sanad
-**Oct 2023 – Present · Cairo · Part-time**
-
-- Apple Health & Google Fit API integration — eliminated **90% of manual data entry**
-- Built full multimedia platform (articles, podcasts, videos, community feed) with offline-first support
-- Custom Lottie-animated calendar system and location-based challenge tracking
-- **4.5★ rating** on both iOS and Android through consistent performance optimisation
-
----
-
-### ⚽ Flutter Engineer — League Plus
-**May 2024 – Mar 2025 · Cairo · Contract**
-
-- GraphQL real-time match data with **99.9% uptime** and sub-second latency
-- Deep linking + referral engine → **+25% user acquisition** uplift
-- FCM push notifications at **40% open rate** · grew community to **30K+ active users**
-
----
-
-### 💻 Flutter Developer — Freelance
-**Aug 2021 – Nov 2023 · Remote**
-
-- Delivered **6+ production apps** across healthcare, media, and transportation independently
-- Integrated payments, real-time chat (Agora), Google Maps, and thermal printing
-- Reusable component libraries cutting dev time by **30%** · **95% client satisfaction rate**
-
----
-
-## `$ adb install --production` — Live Applications
-
-| App | Category | Highlight | Stack |
-|-----|----------|-----------|-------|
-| **Sanad Rewards** 🏅<br>[iOS](https://apps.apple.com/eg/app/sanad-rewards/id6448073834) · [Android](https://play.google.com/store/apps/details?id=com.ubd.sanad) | Health & Wellness | 100K+ downloads · 50K+ active users · 4.5★ | Flutter · BLoC · Firebase · Apple Health |
-| **League Plus** ⚽<br>[Android](https://play.google.com/store/apps/details?id=com.leaguepred.app) | Sports Prediction | 30K+ users · 99.9% uptime · +25% acquisition | Flutter · BLoC · GraphQL · Hive · FCM |
-| **Salute** 🚑 | Medical Transport | −30% patient no-shows · real-time tracking | Flutter · Cubit · Maps SDK · Socket.IO |
-| **The Kitchen** 🍽️<br>[iOS](https://apps.apple.com/us/app/the-kitchen/id6759858829) · [Android](https://play.google.com/store/apps/details?id=com.thekitchen.pos) | Restaurant POS | Full offline-first POS & inventory management | Flutter · BLoC · REST · Local Storage |
-| **I-News TV** 📺<br>[iOS](https://apps.apple.com/us/app/id1532198502) · [Android](https://play.google.com/store/apps/details?id=com.abualgaitinews.app) | Live Streaming | HLS/RTMP adaptive bitrate · custom player | Flutter · BLoC · Video Streaming · Firebase |
-| **A Year in Review** 🏥<br>[iOS](https://apps.apple.com/app/year-in-review/id6747784581) · [Android](https://play.google.com/store/apps/details?id=com.yearinreview.app) | Medical Conference | QR attendance · RTL/LTR localisation | Flutter · Cubit · REST · Firebase |
-| **Pulse** 💪<br>[iOS](https://apps.apple.com/eg/app/pulse-trainer/id6767938059) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.sanad.pulse) | Gym & Fitness | Real-time chat · pedometer · deep linking | Flutter · BLoC · GraphQL · Firebase |
-| **GTS CRM** 📊<br>[iOS](https://apps.apple.com/us/app/crm-gts/id6755529911) | CRM | Client pipeline · offline sync for field teams | Flutter · BLoC · REST · GoRouter |
-| **Islami Hub** 🕌<br>[iOS](https://apps.apple.com/eg/app/islami-hub/id6756878998) | Islamic Companion | Qibla compass · 85%+ FCM delivery rate | Flutter · Cubit · Location · Firebase |
-| **Spider ERP** 🏭 | Enterprise Billing | Thermal printing · barcode scanning · ERP | Flutter · BLoC · REST · Localization |
-
----
-
-## `$ measure --impact`
-
-<div align="center">
-
-| Metric | Result | Context |
-|:-------|:------:|:--------|
-| Codebase complexity | **↓ 40%** | Clean Architecture + MVVM at Girix |
-| Cold-start time | **↓ 35%** | Performance optimisation across apps |
-| UI rendering | **60 fps** | Consistent across all shipped products |
-| Manual data entry | **↓ 90%** | Health API real-time sync at Sanad |
-| Dev time | **↓ 30%** | Reusable component libraries |
-| Client satisfaction | **95%** | On-time delivery, responsive comms |
-
-</div>
-
----
-
-## `$ cat education.txt`
-
-**B.Sc. Computer Science** — Mansoura University (FCIS), 2016–2020
-
-**Certifications**
-- Flutter Advanced — Clean Architecture & MVVM · Udemy (Mar 2025)
-- Certified Software Engineer · HackerRank (Mar 2025)
-- Clean Architecture & Testing Masterclass · Udemy (Dec 2020)
-- Flutter BLoC Pattern · Udemy (Feb 2020)
-- Google Developer Challenge Scholarship: Mobile Web (May 2018)
-- Microsoft Student Partnership (MSP) Internship (Feb 2017)
-
----
-
-## `$ locale --info`
-
-🌍 **Languages:** Arabic (Native) · English (Professional Working)
-✅ **Military Service:** Completed
-📍 **Location:** Cairo, Egypt · Open to remote
-
----
-
-<div align="center">
-
-*"I take products from zero to the App Store, owning architecture, delivery, and the hard decisions in between."*
-
-[![GitHub followers](https://img.shields.io/github/followers/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22)](https://github.com/AhmedRedagh?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22&label=stars)](https://github.com/AhmedRedagh?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=AhmedRedagh&color=00d4aa&style=flat-square&label=profile+views)](https://github.com/AhmedRedagh)
-
-</div>
+**Languages:** Arabic (native) · English (professional working proficiency)
