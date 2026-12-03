@@ -190,6 +190,8 @@ class ElgharbawyApproach {
 
 *"I take products from zero to the App Store, owning architecture, delivery, and the hard decisions in between."*
 
+[![GitHub followers](https://img.shields.io/github/followers/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22)](https://github.com/AhmedRedagh?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/AhmedRedagh?style=flat-square&logo=github&color=00d4aa&labelColor=161b22&label=stars)](https://github.com/AhmedRedagh?tab=repositories)
 [![Profile Views](https://komarev.com/ghpvc/?username=devahmedelgharbawy&color=00d4aa&style=flat-square&label=profile+views)](https://github.com/devahmedelgharbawy)
 
 </div>
