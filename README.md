@@ -134,15 +134,15 @@ class ElgharbawyApproach {
 
 | App | Category | Highlight | Stack |
 |-----|----------|-----------|-------|
-| **[Sanad Rewards](https://play.google.com/)** 🏅 | Health & Wellness | 100K+ downloads · 50K+ active users · 4.5★ | Flutter · BLoC · Firebase · Apple Health |
-| **[League Plus](https://play.google.com/)** ⚽ | Sports Prediction | 30K+ users · 99.9% uptime · +25% acquisition | Flutter · BLoC · GraphQL · Hive · FCM |
-| **[Salute](https://play.google.com/)** 🚑 | Medical Transport | −30% patient no-shows · real-time tracking | Flutter · Cubit · Maps SDK · Socket.IO |
-| **[The Kitchen](https://play.google.com/)** 🍽️ | Restaurant POS | Full offline-first POS & inventory management | Flutter · BLoC · REST · Local Storage |
-| **[I-News TV](https://play.google.com/)** 📺 | Live Streaming | HLS/RTMP adaptive bitrate · custom player | Flutter · BLoC · Video Streaming · Firebase |
-| **[A Year in Review](https://play.google.com/)** 🏥 | Medical Conference | QR attendance · RTL/LTR localisation | Flutter · Cubit · REST · Firebase |
-| **[Pulse](https://play.google.com/)** 💪 | Gym & Fitness | Real-time chat · pedometer · deep linking | Flutter · BLoC · GraphQL · Firebase |
-| **[GTS CRM](https://apps.apple.com/)** 📊 | CRM | Client pipeline · offline sync for field teams | Flutter · BLoC · REST · GoRouter |
-| **[Islami Hub](https://apps.apple.com/)** 🕌 | Islamic Companion | Qibla compass · 85%+ FCM delivery rate | Flutter · Cubit · Location · Firebase |
+| **Sanad Rewards** 🏅<br>[iOS](https://apps.apple.com/eg/app/sanad-rewards/id6448073834) · [Android](https://play.google.com/store/apps/details?id=com.ubd.sanad) | Health & Wellness | 100K+ downloads · 50K+ active users · 4.5★ | Flutter · BLoC · Firebase · Apple Health |
+| **League Plus** ⚽<br>[Android](https://play.google.com/store/apps/details?id=com.leaguepred.app) | Sports Prediction | 30K+ users · 99.9% uptime · +25% acquisition | Flutter · BLoC · GraphQL · Hive · FCM |
+| **Salute** 🚑 | Medical Transport | −30% patient no-shows · real-time tracking | Flutter · Cubit · Maps SDK · Socket.IO |
+| **The Kitchen** 🍽️<br>[iOS](https://apps.apple.com/us/app/the-kitchen/id6759858829) · [Android](https://play.google.com/store/apps/details?id=com.thekitchen.pos) | Restaurant POS | Full offline-first POS & inventory management | Flutter · BLoC · REST · Local Storage |
+| **I-News TV** 📺<br>[iOS](https://apps.apple.com/us/app/id1532198502) · [Android](https://play.google.com/store/apps/details?id=com.abualgaitinews.app) | Live Streaming | HLS/RTMP adaptive bitrate · custom player | Flutter · BLoC · Video Streaming · Firebase |
+| **A Year in Review** 🏥<br>[iOS](https://apps.apple.com/app/year-in-review/id6747784581) · [Android](https://play.google.com/store/apps/details?id=com.yearinreview.app) | Medical Conference | QR attendance · RTL/LTR localisation | Flutter · Cubit · REST · Firebase |
+| **Pulse** 💪<br>[iOS](https://apps.apple.com/eg/app/pulse-trainer/id6767938059) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.sanad.pulse) | Gym & Fitness | Real-time chat · pedometer · deep linking | Flutter · BLoC · GraphQL · Firebase |
+| **GTS CRM** 📊<br>[iOS](https://apps.apple.com/us/app/crm-gts/id6755529911) | CRM | Client pipeline · offline sync for field teams | Flutter · BLoC · REST · GoRouter |
+| **Islami Hub** 🕌<br>[iOS](https://apps.apple.com/eg/app/islami-hub/id6756878998) | Islamic Companion | Qibla compass · 85%+ FCM delivery rate | Flutter · Cubit · Location · Firebase |
 | **Spider ERP** 🏭 | Enterprise Billing | Thermal printing · barcode scanning · ERP | Flutter · BLoC · REST · Localization |
 
 ---
